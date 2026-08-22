@@ -1,0 +1,19 @@
+name: Update LiveDoc
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  update-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger LiveDoc API
+        run: |
+          curl -X POST \
+            https://your-livedoc-domain.com/api/trigger-update \
+            -H "Content-Type: application/json" \
+            -H "X-API-Key: ${{ secrets.LIVEDOC_API_KEY }}" \
+            -d "{\"repo_url\": \"https://github.com/${{ github.repository }}\"}"

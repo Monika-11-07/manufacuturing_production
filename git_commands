@@ -1,0 +1,17 @@
+1. (Recommended) Create and Activate a Virtual Environment
+# Create a virtual environment named 'venv'
+python -m venv venv
+# Activate the virtual environment in PowerShell:
+.\venv\Scripts\Activate.ps1
+# (Or if using Command Prompt (cmd.exe)):
+# venv\Scripts\activate.bat
+
+2. Install Django
+pip install django
+            Or
+python.exe -m pip install --upgrade pip
+
+3.  pip install djangorestframework
+4.  python manage.py migrate
+5. python manage.py runserver
+6. python manage.py show_urls 

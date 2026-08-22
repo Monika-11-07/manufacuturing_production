@@ -1,0 +1,14 @@
+# Python / Django
+*.pyc
+__pycache__/
+venv/
+env/
+ENV/
+*.sqlite3
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
